@@ -87,7 +87,8 @@ client.on(Events.InteractionCreate, async interaction => {
       console.error("Gemini error:", err);
       await interaction.editReply("Uzi malfunctioned while processing that...");
     }
-  } else if (interaction.commandName === "commits") { // commits message
+  // ------ Commits Message ---------
+  } else if (interaction.commandName === "commits") { 
     await interaction.deferReply();
 
     try {
