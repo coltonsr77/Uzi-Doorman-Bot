@@ -1,3 +1,4 @@
+// Updater V1.0
 const { execFile } = require('node:child_process');
 const { promisify } = require('node:util');
 const path = require('node:path');
